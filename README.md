@@ -1,7 +1,7 @@
-# Stratum
+# This is Elias's fork of DEEM Lab's Stratum
 
-[![CI](https://github.com/deem-data/stratum/actions/workflows/test.yml/badge.svg)](https://github.com/deem-data/stratum/actions/workflows/test.yml)
-[![codecov](https://codecov.io/gh/deem-data/stratum/graph/badge.svg?token=QQDTC0RXUN)](https://codecov.io/gh/deem-data/stratum)
+[![CI](https://github.com/e-strauss/stratum/actions/workflows/test.yml/badge.svg)](https://github.com/e-strauss/stratum/actions/workflows/test.yml)
+[![codecov](https://codecov.io/github/e-strauss/stratum/graph/badge.svg?token=JKFX3ODATO)](https://codecov.io/github/e-strauss/stratum)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE.txt)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 
@@ -15,7 +15,7 @@
 - Preserve skrub’s **Python API**; developers can flip a flag to enable Rust.
 - Build cross-platform wheels (Windows / Linux / macOS) so users can install without a Rust toolchain.
 
----
+--ch
 
 ## Installation
 
